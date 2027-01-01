@@ -1,0 +1,26 @@
+name: Suggest an improvement
+description: Propose a change to a project, example or guide.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use non-confidential examples. For partnerships or licensing, [contact VORO](https://voro.capital/#contact).
+  - type: textarea
+    id: need
+    attributes:
+      label: Who needs this change and why?
+      description: Describe the task and what makes it difficult today.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should improve?
+      description: Describe the result and a simple way to verify it.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Supporting examples
+      description: Share a public reference, sample or alternative approach if useful.

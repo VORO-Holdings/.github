@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security concern privately
+    url: https://github.com/VORO-Holdings/.github/blob/main/SECURITY.md
+    about: Find the private reporting channel for the affected project.
+  - name: Contact VORO Holdings
+    url: https://voro.capital/#contact
+    about: Start a non-confidential conversation about partnerships or licensing.
